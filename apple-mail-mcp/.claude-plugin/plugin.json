@@ -1,0 +1,22 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "apple-mail-mcp",
+  "version": "0.1.0",
+  "description": "Fast Apple Mail access on macOS via imdinu's apple-mail-mcp — list accounts and mailboxes, read emails, extract attachments and links, and full-text search backed by a live-updating FTS5 index.",
+  "author": {
+    "name": "Ruslan Kiyanchuk",
+    "email": "ruslan.kiyanchuk@gmail.com",
+    "url": "https://github.com/rkiyanchuk"
+  },
+  "homepage": "https://github.com/rkiyanchuk/agent-plugins/tree/main/apple-mail-mcp",
+  "repository": "https://github.com/rkiyanchuk/agent-plugins",
+  "license": "MIT",
+  "keywords": [
+    "apple",
+    "mail",
+    "email",
+    "mcp",
+    "fts5",
+    "macos"
+  ]
+}

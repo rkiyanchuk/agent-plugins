@@ -40,6 +40,9 @@ instead of the repo slug.
 - [`apple-events-mcp`](./apple-events-mcp) — native macOS Reminders and Calendar
   access via FradSer's `mcp-server-apple-events` (EventKit): full CRUD,
   recurring rules, priorities, location triggers, alarms, and batch operations.
+- [`apple-mail-mcp`](./apple-mail-mcp) — fast Apple Mail access via imdinu's
+  `apple-mail-mcp`: accounts, mailboxes, reading, attachment/link extraction,
+  and FTS5 full-text search with a live-updating index.
 - [`telegram-mcp`](./telegram-mcp) — full Telegram access via the
   `@overpod/mcp-telegram` userbot server: read/send messages, manage chats,
   channels, groups, polls, stories, and more.
